@@ -1,0 +1,35 @@
+# Python environment
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Downloaded datasets
+data/raw/
+data/planetoid/
+
+# Model checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# Temporary files
+~$*
+*.tmp
+Thumbs.db
+.DS_Store
+
+# Sensitive configuration
+.env
+.env.*
+
+# Local Word report
+*.docx

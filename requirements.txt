@@ -1,0 +1,9 @@
+torch==2.5.1
+dgl==1.1.2
+numpy==2.0.1
+scipy==1.15.3
+pandas==2.3.3
+matplotlib==3.10.9
+networkx==3.4.2
+pytest==9.0.1
+python-docx==1.2.0
